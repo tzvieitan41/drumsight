@@ -1,0 +1,297 @@
+12-05 15:18:50.320  1763  2490 W chromium: [1205/151850.320162:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-05 15:18:50.387   516  2320 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stikkodrum.app/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-05 15:18:50.437   516   883 D CoreBackPreview: Window{f9bf14f u0 Splash Screen com.stikkodrum.app}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@bf995e5, mPriority=0, mIsAnimationCallback=false}
+12-05 15:18:50.677   516  2359 E ActivityTaskManager: setVisibility=true while transition is not collecting or finishing ActivityRecord{f98bc25 u0 com.stikkodrum.app/.MainActivity t8} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.EnsureActivitiesVisibleHelper.makeVisibleAndRestartIfNeeded:259 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:196 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+12-05 15:18:50.958   516   546 I ActivityManager: Start proc 2544:com.stikkodrum.app/u0a192 for next-top-activity {com.stikkodrum.app/com.stikkodrum.app.MainActivity}
+12-05 15:18:51.026  2544  2544 I .stikkodrum.app: Late-enabling -Xcheck:jni
+12-05 15:18:51.050  2544  2544 I .stikkodrum.app: Using CollectorTypeCC GC.
+12-05 15:18:51.050  2544  2544 W .stikkodrum.app: Unexpected CPU variant for x86: x86_64.
+12-05 15:18:51.050  2544  2544 W .stikkodrum.app: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-05 15:18:51.207  2544  2544 W ziparchive: Unable to open '/data/app/~~14iFYWkbstI3C7roWc2EQQ==/com.stikkodrum.app-5fg_hm7k54sJ80CL4VvwFw==/base.dm': No such file or directory
+12-05 15:18:51.207  2544  2544 W ziparchive: Unable to open '/data/app/~~14iFYWkbstI3C7roWc2EQQ==/com.stikkodrum.app-5fg_hm7k54sJ80CL4VvwFw==/base.dm': No such file or directory
+12-05 15:18:51.283   516   798 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='com.stikkodrum.app, mAppProcessToken='null'}
+12-05 15:18:51.330  2544  2544 D nativeloader: Configuring clns-6 for other apk /data/app/~~14iFYWkbstI3C7roWc2EQQ==/com.stikkodrum.app-5fg_hm7k54sJ80CL4VvwFw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~14iFYWkbstI3C7roWc2EQQ==/com.stikkodrum.app-5fg_hm7k54sJ80CL4VvwFw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.stikkodrum.app
+12-05 15:18:51.348  2544  2544 V GraphicsEnvironment: ANGLE GameManagerService for com.stikkodrum.app: false
+12-05 15:18:51.348  2544  2544 V GraphicsEnvironment: com.stikkodrum.app is not listed in per-application setting
+12-05 15:18:51.602  2544  2544 W .stikkodrum.app: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-05 15:18:51.625  2544  2544 W .stikkodrum.app: Entry not found
+12-05 15:18:51.630   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{7fb211e com.android.cts.priv.ctsshim/10181} BLOCKED
+12-05 15:18:51.636   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{f3c35f6 com.google.android.youtube/10139} BLOCKED
+12-05 15:18:51.640   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{7581df7 com.android.internal.display.cutout.emulation.corner/10025} BLOCKED
+12-05 15:18:51.641   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{db03464 com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+12-05 15:18:51.642   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{fedbb82 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-05 15:18:51.643   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{fe6a293 com.google.android.onetimeinitializer/10125} BLOCKED
+12-05 15:18:51.643   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{b6e32d0 com.google.android.ext.shared/10100} BLOCKED
+12-05 15:18:51.643   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{e4732c9 com.android.internal.systemui.navbar.gestural_wide_back/10007} BLOCKED
+12-05 15:18:51.644   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6400dce com.android.virtualmachine.res/10178} BLOCKED
+12-05 15:18:51.644   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{8ced4ef com.google.android.federatedcompute/10183} BLOCKED
+12-05 15:18:51.644   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{4cbabfc com.android.managedprovisioning.auto_generated_rro_product__/10024} BLOCKED
+12-05 15:18:51.644   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{a073285 com.android.carrierconfig.auto_generated_rro_vendor__/10078} BLOCKED
+12-05 15:18:51.644   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{e5338da com.android.systemui.emulation.pixel_3_xl/10034} BLOCKED
+12-05 15:18:51.645   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{2258be8 com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+12-05 15:18:51.650   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{5b1867e com.android.systemui.emulation.pixel_fold/10009} BLOCKED
+12-05 15:18:51.653   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{c500c2c com.android.simappdialog.auto_generated_rro_product__/10030} BLOCKED
+12-05 15:18:51.653   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{7d2c6f5 com.android.htmlviewer/10114} BLOCKED
+12-05 15:18:51.654   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{3db8c8a com.google.android.health.connect.backuprestore/10173} BLOCKED
+12-05 15:18:51.654   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{60912fb com.android.systemui.auto_generated_rro_product__/10031} BLOCKED
+12-05 15:18:51.654   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ec7bf18 com.google.android.apps.messaging/10129} BLOCKED
+12-05 15:18:51.655   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{bd5dd71 com.google.android.soundpicker/10137} BLOCKED
+12-05 15:18:51.655   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{9ede756 com.google.android.marvin.talkbackoverlay/10077} BLOCKED
+12-05 15:18:51.656   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{94be3d7 com.google.android.configupdater/10130} BLOCKED
+12-05 15:18:51.664  2544  2544 W .stikkodrum.app: Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-05 15:18:51.664  2544  2544 W .stikkodrum.app: Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-05 15:18:51.664  2544  2544 W .stikkodrum.app: Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-05 15:18:51.664  2544  2544 W .stikkodrum.app: Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-05 15:18:51.664  2544  2544 W .stikkodrum.app: Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{405b4c4 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{719dfad com.android.internal.emulation.pixel_6_pro/10018} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{4f922e2 com.android.internal.emulation.pixel_7_pro/10004} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{380e673 com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{40b5930 com.android.internal.emulation.pixel_3a/10053} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{921c9a9 com.android.internal.emulation.pixel_4a/10011} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{8a8b2e com.android.internal.emulation.pixel_6a/10023} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{4f976cf com.android.internal.emulation.pixel_7a/10033} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{384d85c com.google.android.overlay.googlewebview/10049} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ca45765 com.google.android.hotspot2.osulogin/10189} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{1b82c3a com.android.simappdialog/10112} BLOCKED
+12-05 15:18:51.668   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{7c0b0eb com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{70804e1 com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6ecd206 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{17770c7 com.android.camera2/10147} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{521d6f4 com.android.systemui.auto_generated_rro_vendor__/10076} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{39f0e1d com.google.android.deskclock/10152} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{8740892 com.android.internal.systemui.navbar.twobutton/10020} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6f05263 com.google.android.as/10127} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{8ff6e60 com.google.android.gm/10143} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6a36f19 com.android.internal.systemui.navbar.gestural_extra_wide_back/10045} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{5c61bde com.android.systemui.emulation.pixel_3/10015} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{d8bb1bf com.android.systemui.emulation.pixel_4/10037} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{d5d108c com.android.systemui.emulation.pixel_5/10071} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{3f2e3d5 com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{b9417ea com.android.systemui.emulation.pixel_7/10072} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{653aadb com.android.systemui.emulation.pixel_8/10070} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{10a978 com.android.nfc.auto_generated_rro_product__/10027} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{58ae851 com.android.printspooler/10103} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{e93c8b6 com.android.emergency.auto_generated_rro_product__/10041} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ed819b7 com.google.android.connectivity.resources.goldfish.overlay/10079} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{462e524 com.android.dreams.basic/10104} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{dc4b88d com.google.android.networkstack.tethering.emulator/10022} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{70bba42 com.android.providers.settings.auto_generated_rro_product__/10002} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{3ca9a53 com.google.android.as.oss/10121} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{77b2f90 com.android.traceur.auto_generated_rro_product__/10005} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{1515089 com.google.android.devicelockcontroller/10180} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{91f388e com.google.android.dialer/10128} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{15a88af com.android.internal.emulation.pixel_3/10046} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{f8bb4bc com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{4f56c45 com.android.internal.emulation.pixel_5/10012} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{5da4f9a com.android.internal.emulation.pixel_6/10038} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{d5100cb com.android.internal.emulation.pixel_7/10067} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{1bd60a8 com.android.internal.emulation.pixel_8/10039} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{b0587c1 com.google.android.captiveportallogin/10115} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{fdcb66 com.android.musicfx/10088} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6ecdea7 com.google.android.apps.docs/10154} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{5e05334 com.google.android.apps.maps/10155} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{adbdf54 com.google.android.modulemetadata/10146} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ca1defd com.google.android.markup/10135} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{78b37f2 com.android.providers.settings.auto_generated_rro_vendor__/10080} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{87ebe43 com.google.android.rkpdapp/10174} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6c19cc0 com.google.android.contacts/10153} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ab26df9 com.android.server.telecom.auto_generated_rro_product__/10032} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{310e13e com.google.android.overlay.googleconfig/10055} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6c4fb9f com.android.chrome/10149} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{283c4ec com.android.bips.auto_generated_rro_product__/10035} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{2a2f0b5 com.google.android.apps.customization.pixel/10144} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{5b5d34a com.google.android.tag/10082} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{a07b2bb com.google.android.overlay.permissioncontroller/10003} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{55e43d8 com.google.android.partnersetup/10124} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{2dee331 com.google.android.apps.wallpaper.nexus/10142} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{b05da16 com.google.android.apps.nexuslauncher/10168} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{cf4bf97 com.google.android.nearby.halfsheet/10171} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{c5fc584 com.android.theme.font.notoserifsource/10066} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{b0d816d com.google.android.safetycenter.resources/10185} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{97d81a2 com.android.internal.display.cutout.emulation.waterfall/10040} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{d3bbe33 com.android.internal.systemui.navbar.transparent/10029} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{4d5b5f0 com.google.android.connectivity.resources/10170} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{40dc769 com.android.providers.contacts.auto_generated_rro_product__/10019} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{d615ee com.google.android.feedback/10162} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{9ea0a8f com.google.android.printservice.recommendation/10110} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{178411c com.google.android.apps.photos/10140} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{7d85688 com.google.android.calendar/10145} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{bb27125 com.google.android.documentsui/10098} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{111a2fa com.android.systemui.emulation.pixel_3a_xl/10021} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{b86c0ab com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6565308 com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{3dfaa1 com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{646f4c6 com.google.mainline.telemetry/10151} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{1eebc87 com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{78197b4 com.android.providers.partnerbookmarks/10101} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{79e9fdd com.android.wallpaper.livepicker/10090} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{52d9752 com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-05 15:18:51.682   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{3f09a23 com.android.phone.auto_generated_rro_vendor__/10081} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{67a7b20 com.google.mainline.adservices/10136} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{e6a5cd9 com.android.imsserviceentitlement/10117} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{469d69e com.google.android.healthconnect.controller/10172} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ca8b57f com.android.internal.emulation.pixel_2_xl/10016} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{a5c294c com.android.internal.emulation.pixel_3_xl/10056} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{a9aed95 com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{e98beaa com.android.internal.emulation.pixel_fold/10006} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{29d2a9b com.android.bookmarkprovider/10113} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ec88e38 com.google.android.overlay.pixelconfigcommon/10014} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{e09ce11 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10050} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{91c1b76 com.android.systemui.emulation.pixel_3a/10013} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{499d577 com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{59455e4 com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{4ac3a4d com.android.systemui.emulation.pixel_7a/10017} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ba67902 com.google.android.settings.intelligence/10118} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{66a920b com.google.android.projection.gearhead/10123} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{84c5213 com.google.android.uwb.resources/10175} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{361b8e8 com.android.cts.ctsshim/10182} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{732ec50 com.google.android.wifi.resources/10187} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{a8f2e49 com.google.android.wifi.dialog/10188} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{487234e com.google.android.apps.wallpaper/10161} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{69ffc6f com.google.android.odad/10122} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{de27d7c com.android.settings.auto_generated_rro_product__/10028} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{5936605 com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{5b6265a com.google.android.apps.youtube.music/10156} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{1d9f08b com.android.bluetoothmidiservice/10107} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{797f568 com.android.storagemanager.auto_generated_rro_product__/10026} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ee95d81 com.google.android.cellbroadcastreceiver/10190} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6a04e26 com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{1750a67 android.auto_generated_rro_product__/10069} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{aab0014 com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{84d50bd com.google.android.inputmethod.latin/10141} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6b326b2 android.auto_generated_rro_vendor__/10075} BLOCKED
+12-05 15:18:51.683   516   877 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{fbde603 com.google.android.apps.restore/10120} BLOCKED
+12-05 15:18:51.730  2544  2651 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.stikkodrum.app/app_webview/variations_seed_new"
+12-05 15:18:51.730  2544  2651 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.stikkodrum.app/app_webview/variations_seed"
+12-05 15:18:51.757   516   546 I ActivityManager: Start proc 2653:com.google.android.webview:webview_service/u0a133 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-05 15:18:51.837   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{f3c35f6 com.google.android.youtube/10139} BLOCKED
+12-05 15:18:51.837   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{3a7ff96 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-05 15:18:51.838   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{6f05263 com.google.android.as/10127} BLOCKED
+12-05 15:18:51.838   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{1515089 com.google.android.devicelockcontroller/10180} BLOCKED
+12-05 15:18:51.838   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{26bb717 com.google.android.contacts/10153} BLOCKED
+12-05 15:18:51.838   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{55e43d8 com.google.android.partnersetup/10124} BLOCKED
+12-05 15:18:51.838   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{ee95d81 com.google.android.cellbroadcastreceiver/10190} BLOCKED
+12-05 15:18:51.838   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{84d50bd com.google.android.inputmethod.latin/10141} BLOCKED
+12-05 15:18:52.198   829   829 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.stikkodrum.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-05 15:18:52.303   516   544 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-05 15:18:52.303   516   544 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-05 15:18:52.303   516   544 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-05 15:18:52.357  1047  1047 D CarrierSvcBindHelper: onPackageAdded: com.stikkodrum.app
+12-05 15:18:52.476   516   546 I ActivityManager: Start proc 2729:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.stikkodrum.app/org.chromium.content.app.SandboxedProcessService0:0}
+12-05 15:18:52.478  1047  1346 D ImsResolver: maybeAddedImsService, packageName: com.stikkodrum.app
+12-05 15:18:52.663  2729  2729 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-05 15:18:52.864   516   546 I ActivityManager: Start proc 2792:com.android.chrome/u0a149 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-05 15:18:53.493  2544  2699 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-05 15:18:53.943  2544  2544 D Capacitor: Starting BridgeActivity
+12-05 15:18:53.976  2544  2544 D Capacitor: Registering plugin instance: CapacitorCookies
+12-05 15:18:54.004  2544  2544 D Capacitor: Registering plugin instance: WebView
+12-05 15:18:54.006  2544  2544 D Capacitor: Registering plugin instance: CapacitorHttp
+12-05 15:18:54.016  2544  2544 D Capacitor: Registering plugin instance: SystemBars
+12-05 15:18:54.020  2544  2544 D Capacitor: Registering plugin instance: App
+12-05 15:18:54.154  2544  2544 W Capacitor: Unable to read file at path public/plugins
+12-05 15:18:54.158  2544  2544 D Capacitor: Loading app at https://localhost
+12-05 15:18:54.199  2544  2544 D Capacitor: App started
+12-05 15:18:54.205  2544  2544 D Capacitor/AppPlugin: Firing change: true
+12-05 15:18:54.205  2544  2544 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-05 15:18:54.205  2544  2544 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-05 15:18:54.206  2544  2544 D Capacitor: App resumed
+12-05 15:18:54.314  2544  2697 D Capacitor: Handling local request: https://localhost/
+12-05 15:18:54.373   516  2348 D CoreBackPreview: Window{92c4508 u0 com.stikkodrum.app/com.stikkodrum.app.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2b2a155, mPriority=0, mIsAnimationCallback=false}
+12-05 15:18:54.770   516  1852 W InputManager-JNI: Input channel object 'f9bf14f Splash Screen com.stikkodrum.app (client)' was disposed without first being removed with the input manager!
+12-05 15:18:54.775   516   535 W ziparchive: Unable to open '/data/app/~~14iFYWkbstI3C7roWc2EQQ==/com.stikkodrum.app-5fg_hm7k54sJ80CL4VvwFw==/base.dm': No such file or directory
+12-05 15:18:54.775   516   535 I ActivityTaskManager: Displayed com.stikkodrum.app/.MainActivity for user 0: +4s476ms
+12-05 15:18:54.852   516  1882 I ImeTracker: com.stikkodrum.app:d30b04d3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-05 15:18:54.852   516  1882 I ImeTracker: com.stikkodrum.app:d30b04d3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-05 15:18:54.890  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.stikkodrum.app fieldId=0 fieldName=null extras=null}, false)
+12-05 15:18:55.083   516   544 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-05 15:18:55.129  2544  2762 D Capacitor: Handling local request: https://localhost/report.js
+12-05 15:18:55.161  2544  2544 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-05 15:18:55.161  2544  2544 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-05 15:18:55.161  2544  2544 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-05 15:18:55.222   516   544 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-05 15:18:55.222   516   544 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-05 15:18:55.257   516   544 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-05 15:18:55.257   516   544 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-05 15:18:55.257   516   544 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-05 15:18:55.273  2544  2985 D Capacitor: Handling local request: https://localhost/i18n.js
+12-05 15:18:55.302  2544  2759 D Capacitor: Handling local request: https://localhost/app.js
+12-05 15:18:55.658  2544  3026 W .stikkodrum.app: Long monitor contention with owner ThreadPoolForeg (2697) at android.content.IContentProvider android.app.ActivityThread.acquireProvider(android.content.Context, java.lang.String, int, boolean)(ActivityThread.java:7330) waiters=0 in android.content.IContentProvider android.app.ActivityThread.acquireProvider(android.content.Context, java.lang.String, int, boolean) for 719ms
+12-05 15:18:55.815  2544  2759 W .stikkodrum.app: Long monitor contention with owner ThreadPoolForeg (2762) at java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get()(MimeMap.java:475) waiters=0 in java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get() for 492ms
+12-05 15:18:55.815  2544  2985 W .stikkodrum.app: Long monitor contention with owner ThreadPoolForeg (2762) at java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get()(MimeMap.java:475) waiters=1 in java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get() for 488ms
+12-05 15:18:56.153  2544  2699 D Capacitor: Handling local request: https://localhost/sounds/kick.wav
+12-05 15:18:56.185  2544  2699 D Capacitor: Handling local request: https://localhost/sounds/snare.wav
+12-05 15:18:56.205  2544  2699 D Capacitor: Handling local request: https://localhost/sounds/hh.wav
+12-05 15:18:56.211  2544  2699 D Capacitor: Handling local request: https://localhost/sounds/t1.wav
+12-05 15:18:56.219  2544  2699 D Capacitor: Handling local request: https://localhost/sounds/t2.wav
+12-05 15:18:56.230  2544  2699 D Capacitor: Handling local request: https://localhost/sounds/ft.wav
+12-05 15:18:56.236  2544  2699 D Capacitor: Handling local request: https://localhost/sounds/ride.wav
+12-05 15:18:56.245  2544  2699 D Capacitor: Handling local request: https://localhost/sounds/c1.wav
+12-05 15:18:56.258  2544  2699 D Capacitor: Handling local request: https://localhost/sounds/c2.wav
+12-05 15:18:56.286  2544  2699 D Capacitor: Handling local request: https://localhost/kit.jpg
+12-05 15:18:56.357  2544  2544 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-05 15:18:56.359  2544  2544 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 87119305, pluginId: App, methodName: addListener
+12-05 15:18:56.359  2544  2544 V Capacitor: callback: 87119305, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-05 15:18:57.172   516   546 I ActivityManager: Start proc 3176:com.google.android.webview:webview_apk/u0a133 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-05 15:18:58.109   516   780 W JobServiceContext: Sending onNetworkChanged for a job that isn't started. JobStatus{c8fe834 #u0a133/110 com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService u=0 s=10133 NET READY}
+12-05 15:18:58.175  2653  2653 W JobService: onNetworkChanged() not implemented in org.chromium.android_webview.services.AwVariationsSeedFetcher. Must override in a subclass.
+12-05 15:18:58.959  3176  3176 W JobService: onNetworkChanged() not implemented in org.chromium.android_webview.nonembedded.AwComponentUpdateService. Must override in a subclass.
+12-05 15:18:59.158  3176  3316 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-05 15:18:59.753  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint (unset) for first_image_paint 2.55 s
+12-05 15:18:59.759  2544  2699 D Capacitor: Handling local request: https://localhost/icon-192.png
+12-05 15:18:59.941  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:18:59.944  2544  3409 D ProfileInstaller: Installing profile for com.stikkodrum.app
+12-05 15:19:01.339  1614  1614 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.stikkodrum.app], userId:[0], reason:[package is added.].
+12-05 15:19:01.898   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{194a1bf com.google.android.youtube/10139} BLOCKED
+12-05 15:19:01.898   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{e4b408c com.google.android.googlequicksearchbox/10132} BLOCKED
+12-05 15:19:01.899   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{bfd53d5 com.google.android.gm/10143} BLOCKED
+12-05 15:19:01.899   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{625c7ea com.google.android.dialer/10128} BLOCKED
+12-05 15:19:01.899   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{9fb9adb com.google.android.contacts/10153} BLOCKED
+12-05 15:19:01.899   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{9b1d978 com.google.android.apps.youtube.music/10156} BLOCKED
+12-05 15:19:06.217  1101  1148 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{com.stikkodrum.app/com.stikkodrum.app.MainActivity}
+12-05 15:19:06.506  1757  2438 W earchbox:search: Verification of void org.chromium.net.impl.CronetUrlRequestContext.<init>(hr) took 238.025ms (4243.24 bytecodes/s) (27720B approximate peak alloc)
+12-05 15:19:07.052  1757  2438 W earchbox:search: Verification of java.net.URLConnection org.chromium.net.impl.CronetUrlRequestContext.openConnection(java.net.URL, java.net.Proxy) took 269.121ms (211.80 bytecodes/s) (2672B approximate peak alloc)
+12-05 15:19:08.869  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:19:10.448  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:19:12.252   516   884 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{e89b930 com.google.android.gm/10143} BLOCKED
+12-05 15:19:12.580   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{56b4524 com.android.camera2/10147} BLOCKED
+12-05 15:19:12.601   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{5367a53 com.google.android.devicelockcontroller/10180} BLOCKED
+12-05 15:19:15.306  1407  3169 W .gms.persistent: Verification of void org.chromium.net.impl.CronetUploadDataStream.c(java.lang.Runnable) took 178.124ms (72.98 bytecodes/s) (1720B approximate peak alloc)
+12-05 15:19:15.664  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:19:16.351   516   883 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{d5de9fb com.google.android.settings.intelligence/10118} BLOCKED
+12-05 15:19:16.375   516   883 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{1694a18 com.google.android.settings.intelligence/10118} BLOCKED
+12-05 15:19:17.772  1489  3230 I BlockstoreStorage: Clearing Blockstore Data for package com.stikkodrum.app [CONTEXT service_id=258 ]
+12-05 15:19:18.608  1407  4180 I FontLog : Package com.stikkodrum.app has no metadata [CONTEXT service_id=132 ]
+12-05 15:19:22.063  2544  2544 W .stikkodrum.app: Accessing hidden method Landroid/view/MotionEvent;->getEventTimeNano()J (unsupported, reflection, allowed)
+12-05 15:19:22.278  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:19:22.742  2729  2788 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-05 15:19:22.789  2544  2697 D Capacitor: Handling local request: https://localhost/sounds/snare-kit.wav
+12-05 15:19:22.865  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:19:22.890  2544  2865 D .stikkodrum.app: PlayerBase::PlayerBase()
+12-05 15:19:23.178  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:19:24.075   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{808a811 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-05 15:19:24.075   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{d0aed76 com.google.android.gm/10143} BLOCKED
+12-05 15:19:24.075   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{1453f77 com.google.android.rkpdapp/10174} BLOCKED
+12-05 15:19:24.075   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{dc77e4 com.google.android.settings.intelligence/10118} BLOCKED
+12-05 15:19:24.075   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{745422e com.google.android.projection.gearhead/10123} BLOCKED
+12-05 15:19:27.442  2544  2544 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-05 15:19:27.613  2544  2544 I Capacitor/Console: File:  - Line 334 - Msg: {"canGoBack":false}
+12-05 15:19:27.990  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:19:31.035   516   892 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stikkodrum.app/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-05 15:19:31.065   827   861 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stikkodrum.app/com.stikkodrum.app.MainActivity}
+12-05 15:19:31.238  2544  2544 V Capacitor/AppPlugin: Notifying listeners for event pause
+12-05 15:19:31.238  2544  2544 D Capacitor/AppPlugin: No listeners found for event pause
+12-05 15:19:31.239  2544  2544 D Capacitor: App paused
+12-05 15:19:31.241  2544  2544 D Capacitor/AppPlugin: Firing change: true
+12-05 15:19:31.241  2544  2544 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-05 15:19:31.241  2544  2544 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-05 15:19:31.242  2544  2544 V Capacitor/AppPlugin: Notifying listeners for event resume
+12-05 15:19:31.242  2544  2544 D Capacitor/AppPlugin: No listeners found for event resume
+12-05 15:19:31.242  2544  2544 D Capacitor: App resumed
+12-05 15:19:31.867  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:19:36.997   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{90c3175 com.google.android.apps.messaging/10129} BLOCKED
+12-05 15:19:39.343  2544  2544 E chromium: [ERROR:page_load_metrics_update_dispatcher.cc(178)] Invalid first_paint 5.442 s for first_image_paint 2.55 s
+12-05 15:19:41.557  4798  4801 W ziparchive: Unable to open '/data/app/~~14iFYWkbstI3C7roWc2EQQ==/com.stikkodrum.app-5fg_hm7k54sJ80CL4VvwFw==/base.dm': No such file or directory
+12-05 15:19:41.557  4798  4801 W ziparchive: Unable to open '/data/app/~~14iFYWkbstI3C7roWc2EQQ==/com.stikkodrum.app-5fg_hm7k54sJ80CL4VvwFw==/base.dm': No such file or directory
+12-05 15:19:41.597   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{2682999 com.google.android.apps.messaging/10129} BLOCKED
+12-05 15:19:41.597   516   569 I AppsFilter: interaction: PackageSetting{ca04159 com.stikkodrum.app/10192} -> PackageSetting{85c845e com.google.android.contacts/10153} BLOCKED
